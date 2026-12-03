@@ -1,0 +1,61 @@
+ @media (max-width:1100px) {
+            .container_that_created_by_anirban .circle-card {
+                width: 240px;
+                height: 240px;
+            }
+        }
+
+        @media (max-width:900px) {
+            .container_that_created_by_anirban {
+                justify-content: center;
+                gap: 50px;
+            }
+        }
+
+        @media (max-width:500px) {
+            .container_that_created_by_anirban .circle-card {
+                width: 200px;
+                height: 200px;
+            }
+
+             .container_that_created_by_anirban .circle-card .outer-ring .inner-ring h2{
+                font-size: 30px;
+            }
+        }
+
+        @media (max-width:550px) {
+            .container_that_created_by_anirban .circle-card{
+                width: 200px;
+                height: 200px;
+            }
+
+             .container_that_created_by_anirban .circle-card .outer-ring .inner-ring h2{
+                font-size: 30px;
+            }
+        }
+
+        @media (max-width:380px) {
+            .container_that_created_by_anirban .circle-card {
+                width: 170px;
+                height: 170px;
+            }
+
+           .container_that_created_by_anirban .circle-card .icon-box {
+                width: 45px;
+                height: 45px;
+            }
+        }
+
+        @media (max-width:320px) {
+            .container_that_created_by_anirban .circle-card {
+                width: 150px;
+                height: 150px;
+            }
+
+             .container_that_created_by_anirban .circle-card .outer-ring .inner-ring p {
+                margin-top: 8px;
+                font-size: 12px;
+                font-weight: 600;
+                color: #666;
+            }
+        }

@@ -1,0 +1,61 @@
+@media(max-width:480px){
+    .card_sudipta .child{
+        width: 95%;
+    }
+   .card_sudipta .child .sub .sub_child{
+    width: 350px;
+    height: 420px;
+   } 
+   .card_sudipta .child .sub .sub_child .img .time{
+    width: 31%;
+   }
+  .card_sudipta .child .sub .sub_child .details .details_sub3 .details_sub3_child{
+    width: 50%;
+   }
+   .card_sudipta .child .sub .sub_child .details .details_sub1{
+    font-size: 21px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+   }
+   .card_sudipta .child .sub .sub_child .details .details_sub2{
+     padding-top: 5px;
+    padding-bottom: 5px;
+   }
+   .card_sudipta .child .sub .sub_child .details .details_sub3{
+    padding: 5px 0px;
+   }
+   .card_sudipta .child .sub .sub_child .details .details_sub3 .details_sub3_child .details_sub3_child_sub{
+    width: 35px;
+    height: 35px;
+   }
+}
+
+@media(max-width:380px){
+    .card_sudipta .child{
+        width: 98%;
+    }
+   .card_sudipta .child .sub .sub_child{
+    width: 300px;
+    height: 380px;
+   } 
+    .card_sudipta .child .sub .sub_child .img .time{
+    width: 36%;
+   }
+  .card_sudipta .child .sub .sub_child .details .details_sub3 .details_sub3_child{
+    width: 55%;
+    height: 35px;
+   }
+   .card_sudipta .child .sub .sub_child .details .details_sub1{
+    font-size: 21px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+   }
+   .card_sudipta .child .sub .sub_child .details .details_sub2{
+     padding-top: 5px;
+    padding-bottom: 5px;
+   }
+   .card_sudipta .child .sub .sub_child .details .details_sub3{
+    padding: 5px 0px;
+   }
+   
+}

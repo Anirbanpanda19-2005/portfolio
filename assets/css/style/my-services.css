@@ -1,0 +1,219 @@
+.card_sudipta{
+    /* border: 1px solid red; */
+    width: 100%;
+    height: auto;
+    justify-items: center;
+    padding: 30px 0px;
+}
+.card_sudipta .child{
+/* border: 1px solid red; */
+width: 90%;
+height: auto;
+background-color: var(--bg-color);
+border-radius: 11px;
+}
+.card_sudipta .child .sub{
+    /* border: 1px solid red; */
+    width: 100%;
+    height: auto;
+    padding: 30px 0px;
+    justify-content: center;
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+.card_sudipta .child .sub .sub_child{
+    /* border: 1px solid red; */
+    width: 370px;
+   height: 500px;
+   border-radius: 11px;
+   background-color: var(--common-color);
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+   box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+
+.card_sudipta .child .sub .sub_child .img{
+    /* border: 1px solid red; */
+    width: 100%;
+    height: 250px;
+    position: relative;
+    overflow: hidden;
+     border-radius: 11px 11px 0px 0px;
+}
+.card_sudipta .child .sub .sub_child .img .time{
+    position: absolute;
+    width: 30%;
+    height: 30px;
+    /* border: 1px solid red; */
+    border-radius: 20px;
+    left: 5%;
+    top: 8%;
+    background-color: var(--rear-color);
+    align-content: center;
+    justify-items: center;
+}
+.card_sudipta .child .sub .sub_child .img .time .time_child{
+    /* border: 1px solid rgb(255, 255, 255); */
+    width: 80%;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.card_sudipta .child .sub .sub_child .img .time .time_child .time_child_sub{
+    /* border: 1px solid rgb(247, 236, 236); */
+    width: 20px;
+    height: 20px;
+    color: var(--common-color);
+   display: flex;
+   align-items: center;
+   justify-content: center;
+     font-size: 14px;
+}
+
+.card_sudipta .child .sub .sub_child .img .time .time_child .time_child_sub1{
+    /* border: 1px solid rgb(247, 236, 236); */
+    width: 75px;
+    height: 20px;
+    text-align: center;
+    align-content: center;
+    color: var(--common-color);
+    font-family: var(--font-heading);
+    font-size: 14px;
+    font-weight: 700;
+}
+.card_sudipta .child .sub .sub_child .img img{
+    width: 100%;
+    height: 100%;
+    border-radius: 11px 11px 0px 0px;
+    transition: 0.5s all ease;
+    cursor: pointer;
+}
+ .card_sudipta .child .sub .sub_child .img img:hover{
+    transform: scale(1.1);
+}
+.card_sudipta .child .sub .sub_child .details{
+    /* border: 1px solid red; */
+    width: 100%;
+    height: 230px;
+}
+.card_sudipta .child .sub .sub_child .details .details_sub{
+    /* border: 1px solid red; */
+    width: 97%;
+    padding-left: 3%;
+    height: 30px;
+    font-size: 14px; 
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    
+}
+.card_sudipta .child .sub .sub_child .details .details_sub span{
+    color: var(--paragraph-color);
+    font-family: var(--font-heading);
+    font-size: 15px;
+    font-weight: 600;
+    margin-left: 5px;
+
+}
+.card_sudipta .child .sub .sub_child .details .details_sub1{
+    /* border: 1px solid red; */
+    width: 97%;
+    padding-left: 3%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+     color: var(--secoundary-color);
+    font-family: var(--font-heading);
+    font-size: 25px;
+    font-weight: 700;
+}
+.card_sudipta .child .sub .sub_child .details .details_sub2{
+  /* border: 1px solid red; */
+    width: 97%;
+    padding-left: 3%;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    display: flex;
+    align-items: center;
+   justify-content: space-between;
+  
+
+   
+}
+
+.card_sudipta .child .sub .sub_child .details .details_sub2 .details_sub2-child{
+    /* border: 1px solid red; */
+    
+    width: 85px;
+    height: 30px;
+     color: var(--paragraph-color);
+    font-family: var(--font-heading);
+    font-size: 15px;
+    font-weight: 600;
+    align-content: center;
+}
+.card_sudipta .child .sub .sub_child .details .details_sub2 .details_sub2-child span{
+ 
+    font-size: 14px;
+}
+.card_sudipta .child .sub .sub_child .details .details_sub3{
+     border-top: 1px dashed var(--paragraph-color);
+     width: 96%;
+     margin-left: 2%;
+     height: auto;
+     padding: 8px 0px;
+     display: flex;
+     justify-content: space-between;
+}
+.card_sudipta .child .sub .sub_child .details .details_sub3 .details_sub3_child{
+    /* border: 1px solid red; */
+    width: 43%;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.card_sudipta .child .sub .sub_child .details .details_sub3 .details_sub3_child .details_sub3_child_sub{
+    /* border: 1px solid red; */
+    width: 40px;
+    height: 40px;
+   border-radius: 50%;
+
+    
+}
+.card_sudipta .child .sub .sub_child .details .details_sub3 .details_sub3_child .details_sub3_child_sub img{
+  
+    width: 100%;
+    height: 100%;
+   border-radius: 50%;
+
+    
+}
+.card_sudipta .child .sub .sub_child .details .details_sub3 .details_sub3_child .details_sub3_child_sub1{
+    /* border: 1px solid red; */
+    width: 115px;
+    height: 35px;
+   align-content: center;
+    color: var(--secoundary-color);
+    font-family: var(--font-heading);
+    font-size: 21px;
+    font-weight: 500;
+   
+    
+}
+.card_sudipta .child .sub .sub_child .details .details_sub3 .details_sub3_child1{
+    /* border: 1px solid red; */
+    width: 25%;
+    height: 35px;
+    align-content: center;
+    color: var(--rear-color);
+    font-family: var(--font-heading);
+    font-size: 22px;
+    font-weight: 600;
+    text-align: center;
+}

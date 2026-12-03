@@ -1,0 +1,260 @@
+:root {
+      --af-bg-dark: #0a0b0d;
+      --af-border: rgba(255, 255, 255, 0.12);
+      --af-text-light: #ffffff;
+      --af-text-muted: #8e95a0;
+      --af-btn-primary-bg: #b8866f;
+      --af-btn-primary-hover: #c9957d;
+      --af-btn-primary-text: #111111;
+      --af-transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+      --af-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--af-font);
+      color: var(--af-text-light);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+
+    /* ===================================================
+       2. FOOTER MAIN CONTAINER & BACKGROUND
+       =================================================== */
+    .anirban_footer_of_portfolio_section {
+      position: relative;
+      width: 100%;
+      background-color: #0b0c10;
+      /* ডার্ক মাউন্টেন ব্যাকগ্রাউন্ড ইফেক্ট */
+      background-image: 
+        radial-gradient(circle at 50% 20%, rgba(200, 140, 100, 0.08) 0%, transparent 60%),
+        linear-gradient(to bottom, rgba(10, 11, 14, 0.65) 0%, rgba(10, 11, 14, 0.95) 100%),
+        url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1920&q=80");
+      background-size: cover;
+      background-position: center bottom;
+      background-repeat: no-repeat;
+      color: var(--af-text-muted);
+      overflow: hidden;
+    }
+
+    .anirban_footer_of_portfolio_section_wrapper {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .anirban_footer_of_portfolio_section a {
+      color: rgb(248, 248, 248);
+      /* background-color: rgb(79, 182, 201); */
+      text-decoration: none;
+      transition: color var(--af-transition);
+    }
+
+    .anirban_footer_of_portfolio_section a:hover {
+      color: var(--af-text-light);
+    }
+
+
+
+
+    /* ===================================================
+       3. HERO CTA SECTION
+       =================================================== */
+    .anirban_footer_of_portfolio_section_cta {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 5rem 1rem 3.5rem;
+    }
+
+    /* Eyebrow Subtitle with side lines */
+    .anirban_footer_of_portfolio_section_eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.55);
+      margin-bottom: 1.5rem;
+    }
+
+    .anirban_footer_of_portfolio_section_eyebrow::before,
+    .anirban_footer_of_portfolio_section_eyebrow::after {
+      content: "";
+      display: block;
+      width: 32px;
+      height: 1px;
+      background-color: rgba(255, 255, 255, 0.25);
+    }
+
+    .anirban_footer_of_portfolio_section_heading {
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      font-weight: 400;
+      letter-spacing: -0.03em;
+      color: var(--af-text-light);
+      line-height: 1.1;
+      margin-bottom: 1.25rem;
+    }
+
+    .anirban_footer_of_portfolio_section_subtext {
+      font-size: clamp(0.95rem, 2vw, 1.05rem);
+      color: var(--af-text-muted);
+      max-width: 500px;
+      line-height: 1.6;
+      margin-bottom: 2.5rem;
+    }
+
+    /* CTA Button Group */
+    .anirban_footer_of_portfolio_section_actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .anirban_footer_of_portfolio_section_btn_primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.85rem 1.85rem;
+      background-color: var(--af-btn-primary-bg);
+      color: var(--af-btn-primary-text) !important;
+      font-size: 0.875rem;
+      font-weight: 500;
+      border-radius: 9999px;
+      box-shadow: 0 4px 20px rgba(184, 134, 111, 0.25);
+      transition: background-color var(--af-transition), transform var(--af-transition), box-shadow var(--af-transition);
+    }
+
+    .anirban_footer_of_portfolio_section_btn_primary:hover {
+      background-color: var(--af-btn-primary-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 24px rgba(184, 134, 111, 0.35);
+    }
+
+    .anirban_footer_of_portfolio_section_btn_secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.85rem 1.85rem;
+      background-color: transparent;
+      color: var(--af-text-light) !important;
+      font-size: 0.875rem;
+      font-weight: 500;
+      border-radius: 9999px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      backdrop-filter: blur(4px);
+      transition: border-color var(--af-transition), background-color var(--af-transition), transform var(--af-transition);
+    }
+
+    .anirban_footer_of_portfolio_section_btn_secondary:hover {
+      border-color: var(--af-text-light);
+      background-color: rgba(255, 255, 255, 0.05);
+      transform: translateY(-2px);
+    }
+
+    /* ===================================================
+       4. NAVIGATION BAR (MID SECTION)
+       =================================================== */
+    .anirban_footer_of_portfolio_section_nav_bar {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      padding-top: 1.5rem;
+      padding-bottom: 2rem;
+      font-size: 0.825rem;
+      color: var(--af-text-muted);
+    }
+
+    @media (min-width: 768px) {
+      .anirban_footer_of_portfolio_section_nav_bar {
+        flex-direction: row;
+      }
+    }
+
+    .anirban_footer_of_portfolio_section_nav_left,
+    .anirban_footer_of_portfolio_section_nav_right {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    /* ===================================================
+       5. DIVIDER LINE & BOTTOM FOOTER
+       =================================================== */
+    .anirban_footer_of_portfolio_section_divider {
+      width: 100%;
+      height: 1px;
+      background-color: var(--af-border);
+    }
+
+    .anirban_footer_of_portfolio_section_bottom {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.75rem 0 2.25rem;
+      font-size: 0.8rem;
+      color: var(--af-text-muted);
+    }
+
+    @media (min-width: 768px) {
+      .anirban_footer_of_portfolio_section_bottom {
+        flex-direction: row;
+      }
+    }
+
+    .anirban_footer_of_portfolio_section_copyright span {
+      color: var(--af-text-light);
+    }
+
+    .anirban_footer_of_portfolio_section_credit span {
+      color: var(--af-text-light);
+    }
+
+    /* ===================================================
+       6. FLOATING CALL / ACTION BUTTON
+       =================================================== */
+    .anirban_footer_of_portfolio_section_float_btn {
+      position: fixed;
+      right: 1.5rem;
+      bottom: 1.5rem;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: #d1d5db;
+      color: #111827;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+      z-index: 99;
+      transition: transform var(--af-transition), background-color var(--af-transition);
+    }
+
+    .anirban_footer_of_portfolio_section_float_btn:hover {
+      transform: scale(1.08);
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    .anirban_footer_of_portfolio_section_float_btn svg {
+      width: 18px;
+      height: 18px;
+    }

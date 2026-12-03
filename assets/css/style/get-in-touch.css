@@ -1,0 +1,159 @@
+    .somnath-contact-section {
+    overflow-x: hidden;
+}
+
+@keyframes somnath-fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.somnath-contact-header {
+    text-align: center;
+    padding: 80px 20px;
+    animation: somnath-fadeInUp 0.8s ease-out;
+}
+
+.somnath-contact-header h1 {
+    font-size: 2rem;
+    color: #033053;
+    margin-bottom: 10px;
+}
+
+.somnath-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 80px;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 40px;
+}
+
+.somnath-info-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    animation: somnath-fadeInUp 1s ease-out;
+}
+
+.somnath-info-card {
+    background: linear-gradient(376deg, #033053, #1679c5);
+    padding: 30px;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+    box-shadow: rgba(196, 196, 196, 0.64) 3px 8px 11px;
+    cursor: pointer;
+}
+
+.somnath-info-card:hover {
+    transform: scale(1.02);
+}
+
+.somnath-info-card h3 {
+    color: #fff;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+.somnath-info-card p {
+    color: #e0e0e0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+.somnath-form-panel {
+    background: #f7f7f7;
+    backdrop-filter: blur(10px);
+    padding: 21px;
+    border-radius: 15px;
+    animation: somnath-fadeInUp 1.2s ease-out;
+}
+
+.somnath-input-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+input,
+textarea {
+    width: 95%;
+    padding: 12px;
+    background: rgba(186, 186, 186, 0.185);
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 5px;
+    color: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #1679c5;
+}
+
+.somnath-submit-btn {
+    padding: 13px 25px;
+    background: linear-gradient(376deg, #033053, #1679c5);
+    border-radius: 6px;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    transition: 0.3s;
+    outline: none;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    box-shadow: rgb(79 78 78 / 64%) 0px 8px 24px;
+}
+
+.somnath-submit-btn:hover {
+    color: #1679c5;
+    cursor: pointer;
+}
+
+.somnath-submit-btn:after {
+    content: "";
+    background: #fff;
+    position: absolute;
+    z-index: -1;
+    left: -20%;
+    right: -20%;
+    top: 0;
+    bottom: 0;
+    transform: skewX(-45deg) scale(0, 1);
+    transition: all 0.5s;
+}
+
+.somnath-submit-btn:hover:after {
+    transform: skewX(-45deg) scale(1, 1);
+    -webkit-transition: all 0.5s;
+    transition: all 0.5s;
+}
+
+.somnath-map-container {
+    width: 100%;
+    height: 400px;
+    margin-top: 50px;
+    border-radius: 15px;
+    overflow: hidden;
+    /* border: 1px solid #505050; */
+}
+
+iframe {
+    width: 100%;
+    height: 100%;
+    /* filter: grayscale(1) invert(0.9); */
+}

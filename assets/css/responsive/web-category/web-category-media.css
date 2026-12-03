@@ -1,0 +1,62 @@
+@media (max-width:1256px) {
+    .explor_created_by_suva .right::after{
+    left: -54px;
+    rotate: 232deg;
+    }
+    .explor_created_by_suva .right{
+        width: 70%;
+    }
+}
+@media (max-width:1175px) {
+    .explor_created_by_suva .right::after{
+        left: -51px;
+        rotate: 231deg;
+        height: 139px;
+        top: -27px;
+    }
+}
+
+@media (max-width:1175px) {
+        .explor_created_by_suva .right::after {
+        left: -47px;
+        rotate: 230deg;
+        height: 135px;
+        top: -26px;
+        }
+}
+
+@media (max-width:934px) {
+        .explor_created_by_suva .right::after {
+        left: -47px;
+        rotate: 229deg;
+        height: 130px;
+        top: -22px;
+    }
+}
+@media (max-width:884px) {
+    .explor_created_by_suva .right{
+        width: 100%;
+        border-radius: 0;
+        border: none;
+    }
+    .explor_created_by_suva .left .explor{
+        border-radius: 0;
+        width: 100%;
+        height: 50px;
+    }
+    .explor_created_by_suva .right::after{
+        display: none;
+    }
+    .explor_created_by_suva{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .explor_created_by_suva .left{
+        height: 180px;
+        width: 260px;
+        padding: 0;
+    }
+    .explor_created_by_suva .left .view .btn {
+        margin-top: 15px;
+    }
+}

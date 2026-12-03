@@ -1,0 +1,317 @@
+:root {
+      --primary-gradient: linear-gradient(135deg, #02457a, #0077c5);
+      --primary-dark: #02335a;
+      --primary-light: #0077c5;
+      --text-dark: #0f172a;
+      --text-muted: #64748b;
+      --bg-surface: #ffffff;
+      --card-border: #e2e8f0;
+      --soft-shadow: 0 10px 30px -5px rgba(0, 48, 83, 0.08);
+      --font-heading: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+
+
+
+    /* Container */
+    .about-created-by-santu {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 0;
+    }
+
+    .about-created-by-santu .main {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 60px;
+    }
+
+    /* Left Image Collage Section */
+    .about-created-by-santu .main .sub {
+      width: 48%;
+      position: relative;
+      min-height: 480px;
+    }
+
+    .about-created-by-santu .main .sub .first-img {
+      width: 75%;
+      height: 380px;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+      border: 6px solid #ffffff;
+      position: relative;
+      z-index: 1;
+    }
+
+    .about-created-by-santu .main .sub .first-img img,
+    .about-created-by-santu .main .sub .secound-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .about-created-by-santu .main .sub .first-img:hover img,
+    .about-created-by-santu .main .sub .secound-img:hover img {
+      transform: scale(1.07);
+    }
+
+    .about-created-by-santu .main .sub .secound-img {
+      width: 60%;
+      height: 300px;
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 20px 45px rgba(2, 69, 122, 0.22);
+      border: 6px solid #ffffff;
+      z-index: 2;
+    }
+
+    /* Optional Circular Rotating Badge */
+    .main_round {
+      display: flex;
+      position: absolute;
+      right: -20px;
+      top: -15px;
+      z-index: 3;
+    }
+
+    .main_round .round {
+      width: 130px;
+      height: 130px;
+      animation: anirban 14s linear infinite;
+    }
+
+    .main_round .round img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+    }
+
+    .main_round .arro {
+      position: absolute;
+      width: 58px;
+      height: 58px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: var(--primary-gradient);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 16px rgba(0, 119, 197, 0.4);
+      cursor: pointer;
+    }
+
+    .main_round .arro i {
+      color: #ffffff;
+      font-size: 18px;
+    }
+
+    @keyframes anirban {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    /* Right Text & Accordion Content */
+    .about-created-by-santu .main .sub1 {
+      width: 52%;
+    }
+
+    .about-created-by-santu .main .sub1 .top-row {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      background: var(--primary-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 8px;
+    }
+
+    .about-created-by-santu .main .sub1 .content {
+      font-size: 23px;
+      font-weight: 800;
+      line-height: 1.25;
+      color: #0f172a;
+      margin-bottom: 24px;
+      letter-spacing: -0.02em;
+    }
+
+    .about-created-by-santu .main .sub1 .midil-row {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    /* Accordion Item */
+    .about-created-by-santu .main .sub1 .midil-row .java-script {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      box-shadow: var(--soft-shadow);
+      overflow: hidden;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .about-created-by-santu .main .sub1 .midil-row .java-script:hover {
+      border-color: #cbd5e1;
+    }
+
+    .about-created-by-santu .main .sub1 .midil-row .java-script .main1 {
+      padding: 18px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .about-created-by-santu .main .sub1 .midil-row .java-script .main1 .para {
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: #1e293b;
+      transition: color 0.25s ease;
+    }
+
+    .about-created-by-santu .main .sub1 .midil-row .java-script .main1 .icon i {
+      font-size: 15px;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #f1f5f9;
+      color: var(--primary-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Accordion Dropdown Content */
+    .about-created-by-santu .main .sub1 .midil-row .java-script .main2 {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      padding: 0 22px;
+      font-size: 0.92rem;
+      line-height: 1.65;
+      color: var(--text-muted);
+      transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.35s ease, padding 0.35s ease;
+    }
+
+    /* Active Open State */
+    .about-created-by-santu .main .sub1 .midil-row .java-script.is-active {
+      border-color: rgba(0, 119, 197, 0.3);
+      box-shadow: 0 12px 28px rgba(0, 119, 197, 0.08);
+    }
+
+    .about-created-by-santu .main .sub1 .midil-row .java-script.is-active .main1 .para {
+      color: var(--primary-light);
+    }
+
+    .about-created-by-santu .main .sub1 .midil-row .java-script.is-active .main1 .icon i {
+      transform: rotate(45deg);
+      background: var(--primary-light);
+      color: #ffffff;
+    }
+
+    .about-created-by-santu .main .sub1 .midil-row .java-script.is-active .main2 {
+      opacity: 1;
+      padding: 0 22px 20px 22px;
+    }
+
+    /* Action Button */
+    .about-created-by-santu .main .sub1 .bottom-row {
+      margin-top: 32px;
+    }
+
+    .somnath-submit-btn {
+      padding: 13px 32px;
+      background: var(--primary-gradient);
+      border-radius: 8px;
+      font-size: 15px;
+      color: #ffffff;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: none;
+      cursor: pointer;
+      outline: none;
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+      box-shadow: 0 6px 20px rgba(0, 119, 197, 0.28);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .somnath-submit-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(0, 119, 197, 0.38);
+    }
+
+    .somnath-submit-btn::after {
+      content: "";
+      background: rgba(255, 255, 255, 0.2);
+      position: absolute;
+      z-index: -1;
+      left: -20%;
+      right: -20%;
+      top: 0;
+      bottom: 0;
+      transform: skewX(-45deg) scale(0, 1);
+      transition: transform 0.5s ease;
+    }
+
+    .somnath-submit-btn:hover::after {
+      transform: skewX(-45deg) scale(1, 1);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 992px) {
+      .about-created-by-santu .main {
+        flex-direction: column;
+        gap: 50px;
+      }
+
+      .about-created-by-santu .main .sub,
+      .about-created-by-santu .main .sub1 {
+        width: 100%;
+      }
+
+      .about-created-by-santu .main .sub {
+        max-width: 580px;
+        margin: 0 auto;
+        min-height: 420px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .about-created-by-santu .main .sub {
+        min-height: 330px;
+      }
+
+      .about-created-by-santu .main .sub .first-img {
+        width: 80%;
+        height: 250px;
+      }
+
+      .about-created-by-santu .main .sub .secound-img {
+        width: 65%;
+        height: 200px;
+      }
+
+      .main_round {
+        display: none;
+      }
+    }
